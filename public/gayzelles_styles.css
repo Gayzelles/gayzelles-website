@@ -89,6 +89,9 @@ header.navigation {
   gap: 30px;
   padding-left: 20px;
   width: calc(100% - 20px);
+  position: fixed;
+  top: 0;
+  z-index: 2;
 }
 div.logo-container {
   background-color: var(--sub-text);
@@ -184,7 +187,7 @@ h1, h2, h3 {
 }
 .hero h1 {
   color: var(--gayzelles-red);
-  margin: 100px 0;
+  margin: 150px 0 100px;
   text-align: center;
   font-size: 60px;
   text-shadow: var(--text) 2px 2px, rgba(0, 0, 0, 0.4) 0px 4px 10px;
@@ -298,18 +301,30 @@ footer {
 
 @media screen and (max-width: 768px) {
     /* Styles for screens up to 768px width */
+  header a.header-brand {
+    display: none;
+  }
   header.navigation {
-    width: 100%;
+    gap: 0;
+    overflow-x: scroll;
+    height: 60px;
+   
+  }
+  header div.logo-container {
+    padding: 0 10px 0 20px;
+  }
+  header img.logo {
+    width: 40px;
+    height: 40px;
   }
   header.navigation nav {
-    display: none;
-    /* float: left;
-    position: fixed;
-    bottom: 0;
-    left: -15px;
-    height: 20px;
-    z-index: 1;
-    width: 100%; */
+    margin-left: -12px;
+  }
+  nav li:last-child {
+    margin-right: -10px;
+  }
+  nav a {
+    line-height: 65px;
   }
   /* header.navigation nav ul {
       justify-content: center;
